@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>LiDAR &amp; BIM – Komplexní projekční přístup</title>
+  <!-- External Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-2YkaF9BBbBlx6tK3Tznjv5WwkXZCduVcwRk1V7wONejnva5+1pL1IfqXeozLaqhFHekc6ZqIqgaIVrYPCZ1MBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Chart.js for data visualisations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navigation">
+    <div class="nav-container">
+      <div class="nav-logo">LiDAR &amp; BIM</div>
+      <div class="nav-links">
+        <a href="#about">Úvod</a>
+        <a href="#chart">Trendy</a>
+        <a href="#process">Proces</a>
+        <a href="#documents">Dokumentace</a>
+        <a href="#competition">Konkurence</a>
+        <a href="#future">Budoucnost</a>
+        <a href="#cta">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Komplexní integrace LiDAR a BIM pro moderní stavebnictví</h1>
+    <p>
+      Využijte sílu laserového skenování a informačního modelování budov pro přesné plánování,
+      návrh a realizaci. Naše unikátní 3D full‑service řešení přináší bezkonkurenční
+      přesnost, rychlost i komplexnost – od hladkého záznamu současného stavu až po hotový
+      stavební projekt.
+    </p>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>Proč LiDAR a BIM?</h2>
+      <p>
+        Technologie LiDAR využívá laserové pulzy k vytvoření přesného mračna bodů
+        skutečného prostředí【1†L8-L11】. Ve spojení s Building Information Modeling (BIM) lze
+        tato data převést na digitální dvojče objektu – detailní 3D model, který
+        obsahuje geometrické i semantické informace. Integrace těchto metod přináší
+        revoluční možnosti v rekonstrukcích, plánování a správě budov, protože zajišťuje
+        preciznost, zrychluje rozhodování a umožňuje lepší koordinaci týmů【1†L16-L25】.
+      </p>
+      <p>
+        Díky tomuto přístupu můžete provést virtuální prohlídky, nasimulovat světelné
+        podmínky, analyzovat energetickou náročnost, odhalit kolize instalací a lépe
+        plánovat stavební činnosti【2†L49-L58】. Naše služba kombinuje 3D skenování,
+        parametrické modelování a stavební projektování do jednoho uceleného rámce,
+        který šetří čas, peníze i rizika.
+      </p>
+    </section>
+
+    <!-- Chart Section -->
+    <section id="chart">
+      <h2>Trendy digitalizace ve stavebnictví</h2>
+      <p>
+        Integrace LiDAR a BIM zažívá v posledních letech boom. Rostoucí rychlost
+        skenování, vyšší přesnost a nástup umělé inteligence přinášejí nové možnosti
+        zpracování dat v reálném čase. Graf znázorňuje odhadovaný růst využití LiDAR
+        technologií ve stavebnictví během nadcházejících let【3†L17-L37】.
+      </p>
+      <div class="chart-container">
+        <canvas id="adoptionChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Process / Timeline Section -->
+    <section id="process">
+      <h2>Naše pracovní postupy</h2>
+      <p>
+        Pro dosažení nejvyšší kvality propojujeme laserový skener, pokročilé
+        software pro zpracování dat a profesionální inženýrské know‑how. Níže naleznete
+        přehled klíčových fází komplexního workflow.
+      </p>
+      <div class="timeline" id="timeline">
+        <div class="timeline-item animate" style="transition-delay: 0s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>1. Analýza a příprava</h3>
+            <p>
+              Společně s klientem stanovíme cíle projektu, vyhodnotíme stávající
+              dokumentaci a připravíme plán skenování. Důležitou roli hrají vstupní
+              podklady: projektová dokumentace, stavební výkresy i informace o
+              přístupu na místo.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item animate" style="transition-delay: 0.1s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>2. LiDAR skenování</h3>
+            <p>
+              Pomocí moderních laserových skenerů zachytíme geometrii objektu či
+              krajiny ve formě mračna bodů. Precizní data umožňují vytvořit věrný
+              obraz reality bez nutnosti častých návratů na stavbu【4†L84-L94】.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item animate" style="transition-delay: 0.2s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>3. Zpracování a registrace dat</h3>
+            <p>
+              Mračno bodů vyčistíme od šumu, sesouladíme skeny z různých pozic
+              a připravíme podklady pro modelování. Díky robotickým algoritmům a
+              umělé inteligenci automatizujeme identifikaci konstrukčních prvků
+              a urychlujeme převod na BIM【2†L59-L94】.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item animate" style="transition-delay: 0.3s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>4. Parametrické BIM modelování</h3>
+            <p>
+              V 3D prostředí vytváříme digitální model stavby, který obsahuje
+              geometrické a materiálové informace. Model slouží jako ucelený
+              zdroj dat pro projektování, vizualizace a statické výpočty【3†L51-L57】.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item animate" style="transition-delay: 0.4s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>5. Návrh a analýza</h3>
+            <p>
+              Na základě 3D modelu vypracujeme komplexní návrh včetně architektonické,
+              konstrukční i MEP dokumentace. Simulujeme energetickou účinnost,
+              denní osvětlení, proudění vzduchu či konstrukční kolize – čímž
+              minimalizujeme budoucí rizika a šetříme náklady【2†L49-L58】.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item animate" style="transition-delay: 0.5s;">
+          <div class="timeline-circle"></div>
+          <div class="timeline-content">
+            <h3>6. Realizace a správa</h3>
+            <p>
+              Digitální model je živým podkladem pro stavební práce, monitorování
+              průběhu výstavby a následnou správu objektu. Integrace s informačními
+              systémy a IoT umožňuje vytvoření digitálního dvojčete, jež slouží
+              pro dlouhodobý provoz a údržbu【3†L17-L37】【3†L51-L57】.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section id="documents">
+      <h2>Co vše budete potřebovat?</h2>
+      <p>
+        Před zahájením spolupráce je důležité shromáždit relevantní dokumenty,
+        které umožní efektivní plánování skenování a tvorbu modelu. Správná
+        příprava zrychlí průběh zakázky a minimalizuje počet návštěv na místě.
+      </p>
+      <ul class="documents-list">
+        <li class="animate" style="transition-delay: 0s;">
+          <i class="fas fa-file-contract"></i>
+          <div class="doc-content">
+            <h4>Projektová dokumentace</h4>
+            <p>Disponujete‑li stávajícími výkresy, půdorysy či BIM modely,
+              předání těchto materiálů zrychlí proces verifikace a modelování.
+            </p>
+          </div>
+        </li>
+        <li class="animate" style="transition-delay: 0.1s;">
+          <i class="fas fa-map-marked-alt"></i>
+          <div class="doc-content">
+            <h4>Podklady o lokalitě</h4>
+            <p>Uveďte informace o přístupech, stavebních a bezpečnostních
+              omezeních, skutečných rozměrech a případných dalších
+              geodetických datech pro optimální plánování terénního skenu.
+            </p>
+          </div>
+        </li>
+        <li class="animate" style="transition-delay: 0.2s;">
+          <i class="fas fa-key"></i>
+          <div class="doc-content">
+            <h4>Přístup a povolení</h4>
+            <p>Aktuální klíče, přístupové kódy a bezpečnostní povolení nám
+              umožní rychle a efektivně nasnímat všechny části objektu či
+              pozemku bez časových ztrát.
+            </p>
+          </div>
+        </li>
+        <li class="animate" style="transition-delay: 0.3s;">
+          <i class="fas fa-hard-hat"></i>
+          <div class="doc-content">
+            <h4>Bezpečnostní pokyny</h4>
+            <p>Podrobnosti o bezpečnostních opatřeních, které musíme dodržet
+              během skenování a návštěv objektu, včetně technologických a
+              osobních ochranných prostředků.
+            </p>
+          </div>
+        </li>
+        <li class="animate" style="transition-delay: 0.4s;">
+          <i class="fas fa-cubes"></i>
+          <div class="doc-content">
+            <h4>Katalog materiálů a zařízení</h4>
+            <p>Specifikujte požadované materiály, technické parametry a
+              zařízení, která mají být zahrnuta do modelu, abychom zajistili
+              přesnou integraci do BIM.
+            </p>
+          </div>
+        </li>
+        <li class="animate" style="transition-delay: 0.5s;">
+          <i class="fas fa-file-alt"></i>
+          <div class="doc-content">
+            <h4>Regulační požadavky</h3>
+            <p>Zajistěte seznam všech závazných norem a povolení, které je
+              třeba respektovat (stavební předpisy, požární bezpečnost,
+              ochrana životního prostředí atd.).
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Competitor Comparison Section -->
+    <section id="competition">
+      <h2>Konkurence není připravena</h2>
+      <p>
+        Mnoho poskytovatelů stále spoléhá na zastaralé 2D metody nebo
+        nedostatečně využívá potenciál digitálních dat. Níže shrnujeme
+        klíčové nedostatky tradičních přístupů a ukazujeme, jak naše řešení
+        tyto limity překonává.
+      </p>
+      <div class="competitor-grid">
+        <div class="competitor-card animate" style="transition-delay: 0s;">
+          <h3>Zastaralé 2D plány</h3>
+          <p>Klasičtí geodeti obvykle poskytují 2D výkresy, které neobsahují
+            prostorové informace. To ztěžuje koordinaci a vede ke kolizím na
+            stavbě.
+          </p>
+        </div>
+        <div class="competitor-card animate" style="transition-delay: 0.1s;">
+          <h3>Chybějící detail</h3>
+          <p>Bez laserového skenování jsou data nepřesná. Tato nepřesnost vede
+            k drahým chybám a nutnosti opakovaného měření.
+          </p>
+        </div>
+        <div class="competitor-card animate" style="transition-delay: 0.2s;">
+          <h3>Bez automatizace</h3>
+          <p>Mnoho konkurentů stále ručně překresluje data, což prodlužuje
+            projekt a zvyšuje riziko lidské chyby. My využíváme automatizované
+            algoritmy a AI【3†L17-L37】.
+          </p>
+        </div>
+        <div class="competitor-card animate" style="transition-delay: 0.3s;">
+          <h3>Nedostatečná integrace</h3>
+          <p>
+            Oddělené systémy pro projekty, dokumenty a komunikaci vyvolávají
+            chaos. Náš end‑to‑end přístup propojuje skenování, BIM i řízení
+            stavby do jedné platformy.
+          </p>
+        </div>
+        <div class="competitor-card animate" style="transition-delay: 0.4s;">
+          <h3>Žádné 3D dodávky</h3>
+          <p>Konkurence často nedokáže nabídnout plnohodnotný 3D projekt s
+            detailními analýzami. My nabízíme digitální dvojče včetně
+            virtuálních prohlídek a 4D simulací【3†L51-L57】.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future Trends Section -->
+    <section id="future">
+      <h2>Budoucnost integrace LiDAR &amp; BIM</h2>
+      <p>
+        Technologie LiDAR a BIM se budou i nadále vyvíjet. Očekává se vyšší
+        rychlost skenování, lepší barevná věrnost a využití umělé inteligence pro
+        Extrakci prvků【3†L17-L37】. Dále porostou digitální dvojčata, rozšířená
+        realita a propojování dat se senzory IoT, což umožní inteligentní
+        správu budov.【3†L51-L57】
+      </p>
+      <div class="future-grid">
+        <div class="future-item animate" style="transition-delay: 0s;">
+          <h4>Reálný čas &amp; AI</h4>
+          <p>
+            Nové skenery dokážou snímat a zpracovávat data v reálném čase,
+            přičemž algoritmy strojového učení automaticky identifikují prvky a
+            zvyšují přesnost modelů【3†L17-L37】.
+          </p>
+        </div>
+        <div class="future-item animate" style="transition-delay: 0.1s;">
+          <h4>Digitální dvojčata</h4>
+          <p>
+            Integrace IoT a BIM umožní vytvářet živé digitální dvojče objektu,
+            které poskytuje aktuální informace o provozu, údržbě a energetických
+            datech【3†L51-L57】.
+          </p>
+        </div>
+        <div class="future-item animate" style="transition-delay: 0.2s;">
+          <h4>Rozšířená realita</h4>
+          <p>
+            Nositelné technologie a AR/VR umožní projektantům a stavebníkům
+            vizualizovat projekt v reálném prostředí a efektivněji řešit
+            kolize【3†L17-L37】.
+          </p>
+        </div>
+        <div class="future-item animate" style="transition-delay: 0.3s;">
+          <h4>4D &amp; 5D plánování</h4>
+          <p>
+            Rozšířené časové a nákladové plánování posune projektové řízení na
+            novou úroveň; umožní předvídat náklady, harmonogram a logistiku
+            s vyšší přesností.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta">
+      <div class="cta">
+        <h3>Připraveni na digitální revoluci?</h3>
+        <p>
+          Nechte nás převést váš projekt do nové dimenze. Kontaktujte nás a společně
+          vytvoříme přesný, rychlý a komplexní model, který vás posune před
+          konkurenci.
+        </p>
+        <a href="#" class="btn">Kontaktujte nás</a>
+      </div>
+    </section>
+
+    <!-- Citace -->
+    <section id="citations" style="font-size: 0.8rem; color: var(--muted-colour); padding-top: 0;">
+      <p><strong>Citace:</strong> [1] LiDAR generuje 3D mračno bodů pomocí laserových pulsů【1†L8-L11】. [2] Integrace LiDAR a BIM zvyšuje přesnost a umožňuje simulace pro lepší plánování【1†L16-L25】【2†L49-L58】. [3] Budoucnost LiDAR a BIM: vyšší rychlost, AI a digitální dvojčata【3†L17-L37】【3†L51-L57】. [4] Využití LiDAR‑BIM ve stavebnictví zajišťuje přesnost a eliminuje návštěvy na staveništi【4†L84-L94】.</p>
+    </section>
+  </main>
+
+  <!-- Custom Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>

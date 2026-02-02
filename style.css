@@ -1,0 +1,424 @@
+/*
+ * Style sheet for the LiDAR‑BIM interactive infographic
+ *
+ * This CSS file defines the global theme, typography, layout and animations
+ * used throughout the infographic site. The design uses a modern colour
+ * palette with clean typography and generous white space to guide
+ * the viewer through the story of LiDAR and BIM integration. Sections are
+ * separated with clear headings and subtle backgrounds to create a
+ * structured, engaging reading experience. Animations are lightweight
+ * and triggered on scroll to add visual interest without overwhelming the
+ * content.
+ */
+
+/* CSS Variables define the colour palette and spacing units used
+   consistently across the site. If you wish to change the look and feel
+   later, modify these values centrally. */
+:root {
+  --primary-colour: #204080;      /* deep blue: anchors the design */
+  --secondary-colour: #4fa3d1;    /* accent light blue for highlights */
+  --background-colour: #f5f7fa;   /* soft off‑white background */
+  --foreground-colour: #202020;   /* almost black for text */
+  --muted-colour: #888888;        /* muted grey for secondary text */
+  --line-colour: #d1dce5;         /* light border colour for timelines */
+  --max-content-width: 1100px;    /* maximum width of the page content */
+  --padding: 1.25rem;             /* base padding unit */
+  --radius: 8px;                  /* default border radius for cards */
+  --transition-fast: 0.3s;        /* quick transition for interactions */
+}
+
+/* Global Reset and Typography */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--foreground-colour);
+  background-color: var(--background-colour);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--secondary-colour);
+  text-decoration: none;
+  transition: color var(--transition-fast) ease;
+}
+
+a:hover { color: var(--primary-colour); }
+
+header {
+  background: linear-gradient(135deg, var(--primary-colour) 0%, var(--secondary-colour) 100%);
+  color: #ffffff;
+  padding: calc(var(--padding) * 4) 0;
+  text-align: center;
+  position: relative;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(to bottom, rgba(32, 64, 128, 0.8), rgba(32, 64, 128, 0));
+  pointer-events: none;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  max-width: 760px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: var(--padding);
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-colour);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary-colour);
+  transition: width var(--transition-fast) ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a:focus::after {
+  width: 100%;
+}
+
+main {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: calc(var(--padding) * 4) var(--padding);
+}
+
+section {
+  padding: calc(var(--padding) * 4) 0;
+  border-bottom: 1px solid var(--line-colour);
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--primary-colour);
+  text-transform: uppercase;
+  position: relative;
+}
+
+section h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: var(--secondary-colour);
+  margin-top: 0.5rem;
+}
+
+section p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: var(--foreground-colour);
+}
+
+/* Chart Container */
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem auto;
+}
+
+/* Timeline styles */
+.timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding-left: 2rem;
+  border-left: 4px solid var(--primary-colour);
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--secondary-colour);
+}
+
+.timeline-item {
+  position: relative;
+  margin: 0 0 2rem 0;
+  padding-left: 2rem;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+}
+
+.timeline-item.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-circle {
+  position: absolute;
+  left: -14px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--secondary-colour);
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px var(--primary-colour);
+}
+
+.timeline-content {
+  background: #ffffff;
+  padding: var(--padding);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.timeline-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-colour);
+}
+
+.timeline-content p {
+  font-size: 0.9rem;
+  color: var(--muted-colour);
+  line-height: 1.5;
+}
+
+/* Documents section */
+.documents-list {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.documents-list li {
+  background: #ffffff;
+  padding: var(--padding);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  transition: transform var(--transition-fast) ease, box-shadow var(--transition-fast) ease;
+}
+
+.documents-list li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.documents-list i {
+  font-size: 1.5rem;
+  color: var(--secondary-colour);
+  margin-top: 0.2rem;
+}
+
+.documents-list .doc-content h4 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+  color: var(--primary-colour);
+}
+
+.documents-list .doc-content p {
+  font-size: 0.85rem;
+  color: var(--muted-colour);
+}
+
+/* Competitor section */
+.competitor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.competitor-card {
+  background: #ffffff;
+  padding: var(--padding);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform var(--transition-fast) ease, box-shadow var(--transition-fast) ease;
+  border-top: 5px solid var(--secondary-colour);
+}
+
+.competitor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.competitor-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: var(--primary-colour);
+}
+
+.competitor-card p {
+  font-size: 0.85rem;
+  color: var(--muted-colour);
+  line-height: 1.4;
+}
+
+/* Future trends section */
+.future-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.future-item {
+  background: #ffffff;
+  padding: var(--padding);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform var(--transition-fast) ease, box-shadow var(--transition-fast) ease;
+}
+
+.future-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.future-item h4 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+  color: var(--primary-colour);
+}
+
+.future-item p {
+  font-size: 0.85rem;
+  color: var(--muted-colour);
+  line-height: 1.4;
+}
+
+/* Call‑to‑action section */
+.cta {
+  background: var(--primary-colour);
+  color: #ffffff;
+  padding: calc(var(--padding) * 3);
+  text-align: center;
+  border-radius: var(--radius);
+  margin-top: 3rem;
+}
+
+.cta h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.cta p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: var(--secondary-colour);
+  color: #ffffff;
+  border-radius: var(--radius);
+  font-weight: 600;
+  transition: background var(--transition-fast) ease, transform var(--transition-fast) ease;
+}
+
+.btn:hover {
+  background: #5fb7e5;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  header p {
+    font-size: 1rem;
+  }
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-links {
+    margin-top: 0.5rem;
+  }
+  .timeline {
+    padding-left: 1.5rem;
+  }
+}
+
+/* Animation for fade‑in effect on scroll. Elements with class
+   `.animate` will be faded into view once they enter the viewport. */
+.animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
